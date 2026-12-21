@@ -2,8 +2,12 @@
   --bg-image: url('/images/cover-image-dark.png');
   --bg-color: #000028;
   --accent-color: #ff0070;
+  --accent-color-opt: rgb(255, 0, 112, 0.4);
   --font-family: "IBM Plex mono", sans-serif;
-  --header-title-color: #db00ff;
+  --main-title-color: #db00ff;
+  --section-title-color: #ff0070;
   --title-color: #000028;
   --text-color: #f1b2ce;
+  --min-height: 668px;
+  --decor-color: #ff0070;
 }
