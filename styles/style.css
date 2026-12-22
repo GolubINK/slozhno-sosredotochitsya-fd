@@ -74,7 +74,7 @@
   margin: 7px 0 0 0;
 }
 
-.header-theme-menu-list{
+.header-theme-menu-list {
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -100,8 +100,8 @@
 }
 
 .theme-light .header-theme-menu-button:focus-visible {
-  outline: none;
   border-bottom: 1px solid var(--decor-color);
+  outline: none;
 }
 
 .header-theme-menu-button-active {
@@ -292,7 +292,7 @@
     display: inline;
   }
 
-  .content-section-images{
+  .content-section-images {
     grid-template-columns: 1fr;
     gap: 0;
   }
@@ -354,7 +354,7 @@
     margin: 20px 0 0;
   }
 
-  .header-theme-menu-list{
+  .header-theme-menu-list {
     flex-direction: row;
   }
 
