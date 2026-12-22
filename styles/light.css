@@ -5,7 +5,7 @@
 */
 
 :root.theme-light {
-  --bg-image: url('/images/cover-image-light.png');
+  --bg-image: url('../images/cover-image-light.png');
   --bg-color: #FFF1F7;
   --accent-color: #FF8DCB;
   --accent-color-opt: rgb(53,	52,	48, 0.4);
@@ -20,13 +20,9 @@
   display: none;
 }
 
-.theme-light .header-theme-menu-button:focus {
-  border-bottom: 1px solid var(--decor-color);
-}
-
 @media (prefers-color-scheme: light) {
   :root {
-    --bg-image: url('/images/cover-image-light.png');
+    --bg-image: url('../images/cover-image-light.png');
   --bg-color: #FFF1F7;
   --accent-color: #FF8DCB;
   --accent-color-opt: rgb(53,	52,	48, 0.4);
@@ -39,10 +35,6 @@
 
 .decorative-rec {
   display: none;
-}
-
-.theme-dark .header-theme-menu-button-active {
-  border: 1px solid var(--decor-color);
 }
 
 .header-theme-menu-button:focus {
