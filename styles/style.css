@@ -159,6 +159,10 @@
   color: var(--text-color);
 }
 
+.content-section-advice .card-special-title {
+    display: inline;
+  }
+
 .card-content-link {
   text-decoration: none;
   text-shadow: 2px 2px var(--accent-color);
@@ -277,10 +281,6 @@
   .content-section-advice .content-section-title {
     grid-row: span 2;
     width: 236px;
-  }
-
-  .content-section-advice .card-special-title {
-    display: inline;
   }
 
   .content-section-images {
